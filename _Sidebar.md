@@ -1,4 +1,3 @@
-# My menu
-* [Home][home]
+* [Home][Home]
 
-[home]: https://github.com/BenedictWilkins/world-of-bugs/wiki
+[Home]: https://github.com/BenedictWilkins/world-of-bugs/wiki
